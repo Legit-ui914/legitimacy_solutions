@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us — Legitimate Solutions</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="brand">
+            <img id="logo" src="images/image_387e72d6.jpg" alt="Legitimate Solutions Logo">
+            <h1 class="brand-title">Legitimate Solutions</h1>
+        </a>
+        <nav class="nav-links" aria-label="Primary Navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="join.html" class="active">Join Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-container">
+            <h2 class="page-title">Want to Join Us?</h2>
+            <p class="page-subtitle">Fill in the application form below and attach your resume.</p>
+            <hr>
+
+            <form class="application-form" action="submit.php" method="post" enctype="multipart/form-data">
+                <div class="form-row">
+                    <label class="form-label" for="full-name">Full Name <span class="required-star">*</span></label>
+                    <input type="text" id="full-name" name="full_name" placeholder="e.g., Jane Mwangi" required>
+                </div>
+
+                <div class="form-row">
+                    <label class="form-label" for="id-number">ID Number <span class="required-star">*</span></label>
+                    <input type="text" id="id-number" name="id_number" inputmode="numeric" placeholder="Enter national ID number" required>
+                </div>
+
+                <div class="form-row">
+                    <label class="form-label" for="email">Email Address <span class="required-star">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-row">
+                    <label class="form-label" for="county">County <span class="required-star">*</span></label>
+                    <input type="text" id="county" name="county" placeholder="e.g., Tharaka-Nithi" required>
+                </div>
+
+                <div class="form-row">
+                    <label class="form-label" for="specialization">Specialization <span class="required-star">*</span></label>
+                    <select id="specialization" name="specialization" required>
+                        <option value="" disabled selected>Select your specialization</option>
+                        <option value="frontend">Front End</option>
+                        <option value="backend">Back End</option>
+                        <option value="fullstack">Full Stack</option>
+                        <option value="cybersecurity">Cyber Security</option>
+                        <option value="machine_learning">Machine Learning</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label class="form-label" for="experience">Work Experience (Years) <span class="required-star">*</span></label>
+                    <input type="number" id="experience" name="experience" min="0" max="50" placeholder="0" required>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-label">Currently Employed? <span class="required-star">*</span></span>
+                    <div class="radio-group">
+                        <label for="employed-yes">
+                            <input type="radio" id="employed-yes" name="currently_employed" value="yes" required> Yes
+                        </label>
+                        <label for="employed-no">
+                            <input type="radio" id="employed-no" name="currently_employed" value="no"> No
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <label class="form-label" for="company-name">If Yes, Company Name</label>
+                    <input type="text" id="company-name" name="company_name" placeholder="Current employer (optional)">
+                </div>
+
+                <div class="form-row">
+                    <label class="form-label" for="resume">Resume (PDF / DOCX) <span class="required-star">*</span></label>
+                    <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Submit Application</button>
+                    <button type="reset" class="btn btn-secondary">Clear Form</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Legitimate Solutions. All rights reserved. | Chuka, Kenya</p>
+    </footer>
+</body>
+</html>
